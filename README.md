@@ -93,7 +93,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Accurate Bg Agentic Access](https://apis.io/agentic-access/accurate-bg/accurate-bg-agentic-access/)
+- [Accurate Background Agentic Access](https://apis.io/agentic-access/accurate-bg/accurate-bg-agentic-access/)
 
 #### Collections (9)
 
@@ -109,36 +109,42 @@ Postman and Open Collection request collections.
 - [Accurate Background Adjudication Utility API](https://apis.io/collections/accurate-bg/open-accurate-bg-utility-api/)
 - [Accurate Background Adjudication Verifications API](https://apis.io/collections/accurate-bg/open-accurate-bg-verifications-api/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Accurate Background API Rules](https://apis.io/rules/accurate-bg/accurate-bg-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Accurate Bg Authentication](https://apis.io/security/accurate-bg/accurate-bg-authentication/)
-- [Accurate Bg Domain Security](https://apis.io/security/accurate-bg/accurate-bg-domain-security/)
+- [Accurate Background Authentication](https://apis.io/security/accurate-bg/accurate-bg-authentication/)
+- [Accurate Background Domain Security](https://apis.io/security/accurate-bg/accurate-bg-domain-security/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Accurate Bg Scopes](https://apis.io/scopes/accurate-bg/accurate-bg-scopes/)
+- [Accurate Background Scopes](https://apis.io/scopes/accurate-bg/accurate-bg-scopes/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Accurate Bg Plans Pricing](https://apis.io/plans/accurate-bg/accurate-bg-plans-pricing/)
+- [Accurate Background Plans Pricing](https://apis.io/plans/accurate-bg/accurate-bg-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Accurate Bg Rate Limits](https://apis.io/rate-limits/accurate-bg/accurate-bg-rate-limits/)
+- [Accurate Background Rate Limits](https://apis.io/rate-limits/accurate-bg/accurate-bg-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Accurate Bg Finops](https://apis.io/finops/accurate-bg/accurate-bg-finops/)
+- [Accurate Background Finops](https://apis.io/finops/accurate-bg/accurate-bg-finops/)
 
 ## Where to find this API
 
@@ -152,18 +158,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 28.8** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 29.3** — thin · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
+| Discoverability | 73.2 |
 | Contract quality | 44.1 |
-| Contract governance | 0.0 |
-| Operational transparency | 7.9 |
+| Contract governance | 13.6 |
+| Operational transparency | 7.1 |
 | Developer ergonomics | 31.0 |
-| Access clarity | 21.1 |
+| Access clarity | 17.0 |
 
-**Agent readiness 20.8** — agent-aware
+**Agent readiness 22.0** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -186,8 +192,14 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
-**Regulatory alignment 21.6** — Employment & Payroll
+**Regulatory alignment 15.7** — Employment & Payroll
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/accurate-bg/](https://apis.io/providers/accurate-bg/).
 
