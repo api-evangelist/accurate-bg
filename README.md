@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Accurate Background is an employment background screening and workforce compliance company. Its Accurate API (v3) lets HR platforms, ATS/HRIS vendors, and staffing tools embed background checks - criminal searches, SSN trace, employment and education verification, drug and health screening, driving records, identity/work authorization (Form I-9, E-Verify), and international screening - directly into their own applications. Integrators create candidates, order preset or custom screening packages, track order status and ETA, retrieve completed reports, adjudicate results, and receive status updates via webhooks. A free developer account and sandbox environment are available for testing; production access is provisioned under a screening services agreement.
+Accurate Background provides comprehensive employment background screening and workforce compliance solutions for businesses of all sizes. Their Accurate API (v3) enables HR platforms, ATS/HRIS vendors, and staffing tools to embed a wide range of background checks—including criminal searches, SSN trace, employment and education verification, drug and health screening, driving records, identity/work authorization (Form I‑9, E‑Verify), and international screening—directly into applications. Clients can create candidate profiles, order preset or custom screening packages, monitor order status and ETA, retrieve completed reports, and receive real‑time status updates via webhooks. The platform offers a free developer account and sandbox environment for testing, with production access granted under a formal screening services agreement that ensures data security and regulatory compliance.
 
 **Areas:** Background Checks · Employment Screening · Identity Verification · Compliance · Human Resources · Screening
 
@@ -154,22 +154,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Documentation](https://developer.accuratebackground.com/)
 - [API reference](https://accurate.readme.io/reference)
 - [Sign up](https://developer.accuratebackground.com/)
+- [Support](https://www.accurate.com/support/)
 - [Blog](https://www.accurate.com/blog/)
+- [Privacy policy](https://www.accurate.com/privacy-policy/)
+- [Status](https://status.accurate.com/)
 
 ## API Evangelist rating
 
-**Kin Score 29.3** — thin · rubric 0.28.1 · scored 2026-11-21
+**Kin Score 28.8** — thin · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
-| Discoverability | 73.2 |
+| Discoverability | 66.1 |
 | Contract quality | 44.1 |
-| Contract governance | 13.6 |
-| Operational transparency | 7.1 |
+| Contract governance | 0.0 |
+| Operational transparency | 7.9 |
 | Developer ergonomics | 31.0 |
-| Access clarity | 17.0 |
+| Access clarity | 21.1 |
 
-**Agent readiness 22.0** — agent-aware
+**Agent readiness 22.4** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -194,12 +197,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
-| MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | na |
 
-**Regulatory alignment 15.7** — Employment & Payroll
+**Regulatory alignment 21.6** — Employment & Payroll
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/accurate-bg/](https://apis.io/providers/accurate-bg/).
 
